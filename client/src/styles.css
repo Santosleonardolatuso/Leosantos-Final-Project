@@ -1,0 +1,22 @@
+:root { --gap: 16px; }
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: 0; color: #222; background: #fafafa; }
+a { text-decoration: none; color: inherit; }
+.container { max-width: 960px; margin: 0 auto; padding: var(--gap); }
+.header { display: flex; justify-content: space-between; align-items: center; padding: var(--gap) 0; }
+.brand { font-weight: 700; font-size: 1.25rem; }
+.header nav a { margin-right: 12px; padding: 6px 10px; border-radius: 8px; }
+.header nav a.active { background: #eee; }
+.card { background: white; border: 1px solid #e5e5e5; border-radius: 12px; padding: var(--gap); margin-bottom: var(--gap); }
+.button { display: inline-block; padding: 8px 12px; border-radius: 8px; border: 1px solid #ddd; background: #fff; cursor: pointer; }
+.button.primary { background: #2f80ed; color: white; border-color: #2f80ed; }
+.button.danger { background: #e74c3c; color: white; border-color: #e74c3c; }
+.input, .select { width: 100%; padding: 10px 12px; border: 1px solid #ddd; border-radius: 8px; }
+.form-row { margin-bottom: 12px; }
+.row { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; }
+.badge { display: inline-block; padding: 4px 8px; border-radius: 999px; background: #eee; }
+.status-todo { background: #f1f1f1; }
+.status-in_progress { background: #ffeaa7; }
+.status-done { background: #b8e994; }
+.footer { margin-top: 40px; padding: 16px 0; color: #666; }
+.error { color: #c0392b; margin: 8px 0; }
